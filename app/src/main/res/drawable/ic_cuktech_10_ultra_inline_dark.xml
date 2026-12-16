@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="230dp"
+    android:height="20dp"
+    android:viewportWidth="380"
+    android:viewportHeight="34">
+
+    <!-- CUKTECH (light crisp ink for Dark Mode header) -->
+    <path
+        android:pathData="M23,6 L13,6 A10.5,10.5 0 0,0 13,27 L23,27"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:pathData="M32,4 L32,18.5 A8.5,8.5 0 0,0 49,18.5 L49,4"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:pathData="M59,4 L59,29 M59,16.5 L67.5,16.5 M65,16.5 L76,5 M66.5,16.5 Q74,16.5 74,23 L74,29"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:pathData="M83,6 L104,6 M93.5,6 L93.5,29"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:pathData="M130,6 L111,6 L111,27 L130,27 M111,16.5 L128,16.5"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:pathData="M156,6 L146,6 A10.5,10.5 0 0,0 146,27 L156,27"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:pathData="M165,4 L165,29 M185,4 L185,29"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.6" />
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M177,8 L170.5,17.5 L175,17.5 L173,25 L180.5,15 L176,15 Z" />
+
+    <path
+        android:pathData="M201,6 L209,6 L209,29 M219,6 L239,6 Q246,6 246,13 L246,27 L219,27 L219,12"
+        android:strokeColor="#F1F5F9"
+        android:strokeWidth="4.4" />
+
+    <!-- Luminous gold ULTRA for Dark Mode -->
+    <path
+        android:pathData="M261,8 L261,21 Q261,27 267,27 L276,27 Q282,27 282,21 L282,8 M290,8 L290,27 L308,27 M312,9.5 L331,9.5 M321.5,9.5 L321.5,28 M337,28 L337,9.5 L350,9.5 Q354.5,9.5 354.5,14 Q354.5,18.5 350,18.5 L337,18.5 M348,18.5 L355,28 M361,28 L361,13 Q361,9.5 364.5,9.5 L374.5,9.5 Q378,9.5 378,13 L378,28 M361,19 L378,19"
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.8" />
+</vector>

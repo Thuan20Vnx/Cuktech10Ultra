@@ -1,0 +1,22 @@
+# Signing keys & local environment (NEVER commit!)
+*.jks
+*.keystore
+local.properties
+
+# Gradle & build outputs
+.gradle/
+.kotlin/
+.stitch/
+build/
+app/build/
+*.apk
+*.aab
+
+# Unrelated local docs
+LUMIAS_F08_PRO_APP_BLUEPRINT.md
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
